@@ -1,0 +1,25 @@
+n,date,session,engine,query,aim,used
+1,2026-12-04,earlier chat,general web search,game-based speech therapy pitch loudness visual feedback children evaluation,display-games,Lopes 2019; Lan 2014; Hair 2021; Schaefer 2016
+2,2026-12-04,earlier chat,general web search,voice-controlled game deaf children speech training vowel visualization study,DHH games,Bujas 2017
+3,2026-12-04,earlier chat,general web search,Vocal Joystick Bilmes non-verbal voice cursor control,verify an example recalled from memory,Harada 2008; Harada 2009
+4,2026-12-04,earlier chat,general web search,"Igarashi Hughes ""Voice as sound"" non-verbal voice input interactive control",verify an example recalled from memory,Igarashi 2001
+5,2026-12-04,earlier chat,general web search,Sporka Kurniawan non-speech input speech recognition real-time control computer games Tetris,verify an example recalled from memory,Sporka 2006
+6,2026-12-04,earlier chat,general web search,Voice Controlled Quiz for People with Hearing Impairment Springer 2017 authors,verify bibliographic details,Bujas 2017; lead to Pratt 1993
+7,2026-12-04,this session,general web search (extended),systematic review serious games speech therapy children voice input,existing reviews,Saeedi 2022; Abdoulqadir 2025
+8,2026-12-04,this session,general web search (extended),computer-based speech training games hearing-impaired children pitch loudness display evaluation,"DHH, older work",Mahshie 1988; Öster 1996
+9,2026-12-04,this session,general web search (extended),non-speech vocalization game input humming whistling evaluation CHI,nonverbal input (HCI),CHANTI 2011; Mahmud 2007; singing input 2022
+10,2026-12-04,this session,general web search (extended),voice quality roughness breathiness real-time visual feedback game,roughness / voice quality,dysphonia game preprint 2015; no game mapping roughness
+11,2026-12-04,this session,general web search,Hailpern Spoken Impact Project vocalization autism visualization children CHI,nonverbal vocalisation as target,Hailpern 2009; Talking Points
+12,2026-12-04,this session,general web search,"Hämäläinen ""Musical computer games played by singing""",verify item cited by Sporka 2006,Hämäläinen 2004
+13,2026-12-04,this session,general web search,"""Speech training aids for hearing-impaired individuals"" III preliminary observations clinic homes authors 1988",verify bibliographic details,Mahshie 1988
+14,2026-12-04,this session,general web search (extended),deaf children cochlear implant serious game vocalization voice production 2023 2024 study,recent DHH games,"FunSpeech trial; others were auditory (perception) training, not voice input"
+15,2026-12-04,this session,general web search,FunSpeech tablet serious game speech production children hearing loss results publication,follow up FunSpeech,Glück 2019; trial NCT04454255; results not found
+16,2026-12-04,this session,general web search,visiBabble reinforcement early vocalization Fell infants,pre-speech vocalisation,Fell 2004
+17,2026-12-04,this session,general web search (extended),game controlled by vocal growl scream nonlinear phenomena subharmonics detection interactive,nonlinear phenomena,perception studies only; Harmonionz 2021 surfaced; no NLP-driven game
+18,2026-12-04,this session,general web search,MOGAT mobile games auditory training cochlear implants pitch production singing evaluation Zhu,CI singing games,Zhou 2012; Duan 2017
+19,2026-12-04,this session,general web search,Pratt Heintzelmann Deming 1993 IBM SpeechViewer vowel accuracy module hearing impairment efficacy,verify reference-list lead,Pratt 1993; Ryalls 1994
+20,2026-12-04,this session,general web search,"""Intuitive visualizations of pitch and loudness in speech"" Psychonomic Bulletin authors 2016",verify bibliographic details,Schaefer 2016
+21,2026-12-04,this session,general web search (extended),CHI PLAY voice-controlled game nonverbal vocal input children 2023 2024 2025,recent HCI,Shouting Match 2023
+22,2026-12-04,this session,general web search,VocSyl visualizing syllable production children autism speech delays ASSETS 2010 Hailpern,follow up Hailpern,DeThorne 2015
+23,2026-12-07,this session,general web search (extended),formant visual feedback game children vowel production real-time evaluation,formants,Vowel Game; Retrogaming 2014; non-game formant displays not included
+24,2026-12-07,this session,general web search (extended),vowel space game F1 F2 controlled character speech training deaf children,"formants, DHH",Lopes et al. ACE 2016 (earlier version of Lopes 2019); no DHH formant game

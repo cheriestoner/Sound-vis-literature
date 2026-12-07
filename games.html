@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seeing Voice · Voice games</title>
+<meta name="description" content="Side review: games and interfaces controlled by the voice, continuous and discrete.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script src="data/data.js"></script>
+<script src="data/games.js"></script>
+<script src="assets/common.js"></script>
+<style>
+  .g-prose { max-width: 820px; display: grid; gap: 12px; }
+  .g-prose p, .g-prose li { font-size: 15.5px; }
+  .g-prose ol, .g-prose ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+  .ours { color: var(--muted); font-family: var(--f-mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; margin-right: 4px; }
+  .status { padding: 14px 16px; font-size: 14px; border-left: 4px solid var(--warn, #b7791f); }
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .two .panel { padding: 14px 16px; display: grid; gap: 6px; align-content: start; font-size: 14px; }
+  .two h3 { font-size: 18px; }
+  .matrix { border-collapse: collapse; font-size: 13.5px; }
+  .matrix th, .matrix td { padding: 6px 12px; border-bottom: 1px solid var(--line); text-align: center; }
+  .matrix th:first-child, .matrix td:first-child { text-align: left; }
+  .matrix th { font-family: var(--f-mono); font-size: 11px; font-weight: 500; color: var(--muted); text-transform: uppercase; }
+  .matrix td.zero { color: var(--bad, #c0392b); font-weight: 600; }
+  .matrix tr.empty td:first-child { color: var(--bad, #c0392b); }
+  table.gt { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 1250px; }
+  .gt th { text-align: left; font-family: var(--f-mono); font-size: 11px; font-weight: 500; color: var(--muted); text-transform: uppercase; padding: 8px 10px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); }
+  .gt td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .gt .who { min-width: 240px; } .gt .who b { display: block; } .gt .who span { color: var(--muted); font-size: 12px; }
+  .gt .map { min-width: 230px; max-width: 34ch; } .gt .res { min-width: 220px; max-width: 34ch; }
+  .gt .note { color: var(--muted); font-size: 12px; display: block; margin-top: 4px; }
+  .badge { display: inline-block; font-family: var(--f-mono); font-size: 11px; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line); white-space: nowrap; }
+  .badge.display-game { border-color: var(--ok, #2f855a); color: var(--ok, #2f855a); }
+  .badge.control { border-color: var(--c2, #6b46c1); color: var(--c2, #6b46c1); }
+  .badge.borderline { border-color: var(--warn, #b7791f); color: var(--warn, #b7791f); }
+  .badge.dhh { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; align-items: center; }
+  .log td, .log th { font-size: 12.5px; }
+  @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+.src { display:inline-block; font-family: var(--f-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing:.04em; color: var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 4px; margin-right:2px; }
+  a.sref { color: inherit; text-decoration: underline dotted; text-underline-offset: 2px; }
+  .gt tr { scroll-margin-top: 90px; }
+  .gt tr.hit td { background: color-mix(in srgb, var(--warn) 18%, transparent); transition: background .3s; }
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html">Seeing Voice</a>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Overview</a>
+    <a href="studies.html">Studies</a>
+    <a href="games.html">Voice games</a>
+    <a href="method.html">Method</a>
+    <a href="verify.html">Checks</a>
+  </nav>
+  <button class="theme-btn" type="button"></button>
+</div></header>
+
+<main class="wrap" style="gap:40px">
+  <section class="hero">
+    <span class="kicker">Side review · voice games</span>
+    <h1>Games and interfaces played with the voice</h1>
+    <p class="lede"><b>Review question.</b> Which games and interfaces are controlled by the voice? Non-game interfaces (cursor control, text entry, feedback displays) are kept for comparison and can be filtered out with <i>game</i>. Which acoustic features drive them, is the control continuous or discrete, for which users, and how were they evaluated?</p>
+    <p style="max-width:820px;font-size:15px"><b>Context.</b> Prepared for the gamification project, which aims to help deaf children learn volitional nonverbal vocalisation, with pitch, loudness, formants and nonlinear phenomena as candidate features. This goal only decides which gaps the discussion looks at; it is not a search or inclusion criterion. The page is kept apart from the main review because only part of it overlaps: games where the voice is only a command fall outside the main criteria but are kept here for comparison.</p>
+    <div class="panel status"><b>Status, 7 Dec 2026.</b> A rapid purposive search: 24 web searches (22 on 4 Dec, 2 on formants on 7 Dec) with a general search engine (log at the end), plus checks of reference lists. No bibliographic database was searched and nothing was screened in two stages, so the set is <b>not</b> representative and not ranked by recency or citations. “Not found” below means not found in these searches. Every entry was checked against its abstract or record online; details marked “to verify” come from that check, not from the full text.</p>
+  </section>
+
+  <section class="g-prose" aria-labelledby="kinds-h">
+    <h2 id="kinds-h">Two dimensions, both usable as filters</h2>
+    <p><span class="ours">Ours</span>A coding scheme made for this page, not taken from the literature.</p>
+    <ol>
+      <li><b>Control</b>: how the sound acts on the game. <i>Continuous</i>: a feature value moves something. <i>Discrete</i>: a recogniser picks a category (a word, a hum, a syllabic babble) and the game reacts. <i>Both</i>, or <i>unknown</i> from the abstract.</li>
+      <li><b>Readable</b>: looking only at the screen, could one roughly tell what the last sound was like (higher or lower, louder or softer, longer or shorter)? <i>Yes</i>, <i>partly</i>, <i>no</i>, or <i>unknown</i>. This is a judgement and less precise than control; it often needs the full text.</li>
+    </ol>
+    <p>The two usually go together, but not always: the Vocal Joystick is continuous control, yet its cursor does not show what the voice sounded like (readable: no). The table counts studies in each combination; click a cell to filter the study list.</p>
+    <div class="panel table-scroll" style="padding:6px 8px"><table class="matrix" id="cross"></table></div>
+  </section>
+
+  <section class="g-prose" aria-labelledby="feat-h">
+    <h2 id="feat-h">Which features drive the games</h2>
+    <p>Number of studies (excluding the two reviews) using each acoustic feature, by type of control. Rows with no study are in red.</p>
+    <div class="panel table-scroll" style="padding:6px 8px"><table class="matrix" id="matrix"></table></div>
+  </section>
+
+  <section class="g-prose" aria-labelledby="find-h">
+    <h2 id="find-h">What this sample suggests</h2>
+    <p class="muted" style="font-size:13.5px">Each statement is marked by where it comes from: <span class="src">abstract</span> the authors' abstract or record, <span class="src">text</span> the paper's own text where only that was seen, <span class="src">record</span> a trial registry or project page, <span class="src">count</span> a count over our coding, <span class="ours">Ours</span> our interpretation. Names link to the row in the table below. Everything describes this sample only.</p>
+    <ol>
+      <li><b>Features.</b> <span class="src">count</span> Every continuous study whose features are stated uses pitch, loudness or duration (see the feature table above). <span class="src">abstract</span> Vowel quality is the target in the SpeechViewer studies (<a class="sref" href="#s-pratt1993">Pratt et al. 1993</a>, <a class="sref" href="#s-ryalls1994">Ryalls et al. 1994</a>) and one of the control dimensions of the Vocal Joystick (<a class="sref" href="#s-harada2008">Harada et al. 2008</a>). Formants drive two games, both vowel-based: a vowel chart (<a class="sref" href="#s-vowelgame">The Vowel Game</a>) and vowel recognition in retro games (<a class="sref" href="#s-retrogaming2014">Retrogaming</a>). Syllables and phonemes are detected by classifiers (<a class="sref" href="#s-fell2004">visiBabble</a>, <a class="sref" href="#s-hair2021">Apraxia World</a>, <a class="sref" href="#s-gluck2019">FunSpeech</a>). <span class="src">count</span> No study in the sample maps roughness, subharmonics, chaos or other nonlinear phenomena; the two searches aimed at them (queries 10 and 17) returned perception studies, not games. <span class="src">text</span> One dysphonia game steers a spaceship with pitch and leaves loudness out; GRBAS, which includes roughness, is named only as a severity scale in its background (<a class="sref" href="#s-gamedysphonia2015">arXiv 1504.01030</a>).</li>
+      <li><b>Nonverbal vocalisation as the target.</b> <span class="src">abstract</span> Vocalisation itself is the target behaviour in work with infants and with nonverbal children with autism: visiBabble reinforces syllabic over non-syllabic vocalisations (<a class="sref" href="#s-fell2004">Fell et al.</a>); Spoken Impact examines audio-visual feedback on vocalisations (<a class="sref" href="#s-hailpern2009">Hailpern et al. 2009</a>); Talking Points analyses speech-like and non-speech-like vocalisations separately (<a class="sref" href="#s-hailpern-talkingpoints">Talking Points</a>). In HCI, nonverbal sounds are studied as input: humming (<a class="sref" href="#s-sporka2006">Sporka et al. 2006</a>), humming or whistling (<a class="sref" href="#s-sporka2011">CHANTI</a>, <a class="sref" href="#s-mahmud2007">Mahmud et al. 2007</a>), vowels (<a class="sref" href="#s-harada2008">Vocal Joystick</a>), shouts (<a class="sref" href="#s-shoutingmatch2023">Shouting Match</a>). <span class="src">abstract</span> The abstracts of the systems for deaf or hard-of-hearing users describe their aim as speech production (<a class="sref" href="#s-mahshie1988">Mahshie et al. 1988</a>, <a class="sref" href="#s-pratt1993">Pratt et al. 1993</a>, <a class="sref" href="#s-gluck2019">FunSpeech</a>) or musical pitch perception and production (<a class="sref" href="#s-zhou2012">MOGAT</a>, <a class="sref" href="#s-duan2017">SECCIMA</a>); none names nonverbal vocalisation as the target.</li>
+      <li><b>Recognition as a barrier.</b> <span class="src">text</span> The review by <a class="sref" href="#s-saeedi2022">Saeedi et al. 2022</a> reports that the speech-therapy games it covers are mostly controlled by speech recognition, and lists difficulties with voice, syllable and speech recognition among the challenges; its table notes one game that did not recognise “low tune” voices, so children had to speak loudly. <span class="src">abstract</span> In one comparison, humming beat spoken commands in both time and accuracy for controlling Tetris (<a class="sref" href="#s-sporka2006">Sporka et al. 2006</a>). <span class="ours">Ours</span> This suggests a trade-off for the design: continuous control avoids a recogniser and can show how far a sound is from a target, while discrete control gives a clear goal but inherits recognition errors. The sample does not test this directly.</li>
+      <li><b>Evaluation.</b> <span class="src">abstract</span> Several abstracts call their study preliminary, pilot or feasibility (<a class="sref" href="#s-mahshie1988">Mahshie et al. 1988</a>, <a class="sref" href="#s-lan2014">Flappy Voice</a>, <a class="sref" href="#s-gluck2019">FunSpeech</a>, <a class="sref" href="#s-shoutingmatch2023">Shouting Match</a>). Comparisons that are reported: game vs no game (<a class="sref" href="#s-lopes2019">Lopes et al. 2019</a>), SpeechViewer vs traditional training, 4 + 4 children (<a class="sref" href="#s-ryalls1994">Ryalls et al. 1994</a>), VocSyl vs Pacing Board vs active control, 18 children (<a class="sref" href="#s-dethorne2015">DeThorne et al. 2015</a>), two counterbalanced home blocks, 10 children (<a class="sref" href="#s-hair2021">Hair et al. 2021</a>), SECCIMA vs MOGAT, 12 children (<a class="sref" href="#s-duan2017">Duan et al. 2017</a>), humming vs speech commands (<a class="sref" href="#s-sporka2006">Sporka et al. 2006</a>), Vocal Joystick vs two speech-based cursor methods (<a class="sref" href="#s-harada2008">Harada et al. 2008</a>). <span class="src">record</span> The FunSpeech crossover trial (n = 13) is registered as completed; no results were found in our searches. <span class="src">count</span> For 9 studies the design could not be read from the abstract.</li>
+      <li><b>Mapping rationale.</b> <span class="src">abstract</span> <a class="sref" href="#s-schaefer2016">Schaefer et al. 2016</a> is the only study here that compares mappings of pitch and loudness to visual dimensions; it is not a game. <span class="src">text</span> Its introduction refers to the crossmodal-correspondence literature. <span class="src">count</span> Whether the game papers justify their mappings has not been coded; this needs the full texts.</li>
+    </ol>
+  </section>
+
+  <section class="g-prose" aria-labelledby="q-h">
+    <h2 id="q-h">Questions for the meeting</h2>
+    <p class="muted" style="font-size:13.5px">Our questions, raised by the gaps above; not findings.</p>
+    <ul>
+      <li>Which features become game mechanics, and which are only shown as feedback? Roughness and nonlinear phenomena would be new as game variables in this sample.</li>
+      <li>Continuous, discrete or both: for example a continuous display with discrete goal events?</li>
+      <li>Which nonverbal vocalisations, and towards what goal: vocal control and exploration in their own right, or as a step towards speech?</li>
+      <li>Age range and setting (home, school, clinic), and who supervises.</li>
+      <li>What would count as success: production measures, engagement, or both?</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="tab-h">
+    <div class="section-head"><span class="kicker">Coded studies</span><h2 id="tab-h">Studies</h2>
+      <p>Source of truth: <code>data/games.csv</code>. After editing, run <code>python3 tools/build_games.py</code>.</p></div>
+    <div class="filters" id="filters"></div>
+    <div class="panel table-scroll"><table class="gt" id="gtable"></table></div>
+  </section>
+
+  <section aria-labelledby="log-h">
+    <div class="section-head"><span class="kicker">Search log</span><h2 id="log-h">How the studies were found</h2>
+      <p>Searches on 4 and 7 Dec 2026 with a general web search engine, first page of results (about 10 hits). Queries 3–5 checked examples recalled from memory; they are marked <i>memory-then-verified</i> in the table. Source: <code>data/games-search.csv</code>.</p></div>
+    <div class="panel table-scroll"><table class="gt log" id="glog" style="min-width:900px"></table></div>
+  </section>
+
+  <footer class="foot"><span>Data built <span id="gbuilt"></span>.</span><span>Next steps: screen the reference lists of Saeedi et al. 2022 and Abdoulqadir &amp; Loizides 2025; search ACM DL (CHI PLAY, ASSETS, IDC) and PubMed with documented strings; read full texts to fill the “to verify” fields.</span></footer>
+</main>
+<script src="assets/games.js"></script>
+</body>
+</html>
