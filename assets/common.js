@@ -36,9 +36,8 @@
 
   // ---------- labels ----------
   const CRIT = {
-    "1": { short: "Reading", long: "Reading speech from displays" },
-    "2": { short: "Voice training", long: "Displays as voice-training feedback" },
-    "3": { short: "DHH", long: "Sound visualization for deaf and hard-of-hearing users" },
+    "1": { short: "Others' voices", long: "Observing others' voices" },
+    "2": { short: "Own voice", long: "Visual feedback on one's own voice" },
   };
   const VALUE = {
     whose_sound: { own: "own voice", other: "others' sound", both: "own + others", unknown: "?" },

@@ -42,7 +42,7 @@ To decide with Kasia and David: A or B.
 - **Concept**: a visual display of sound, computed from the acoustic signal (or, for criterion 3 only, driven by MIDI and designed for DHH users), **and** a user study in which people used it and something was measured.
 - **Context**: any setting (lab, clinic, classroom, everyday life).
 - Exclusion reasons to record at full-text stage, one per study:
-  `not-visual` · `not-sound` · `symbolic-not-DHH` · `notation` · `no-user-study` · `experts-only` · `physiological-only` · `not-retrievable` · `language`.
+  `not-visual` · `not-sound` · `not-voice` · `notation` · `no-user-study` · `experts-only` · `physiological-only` · `not-retrievable` · `language`.
 
 ## 4. Sources
 
@@ -145,3 +145,29 @@ From the earlier notes (Appendix B) and the 1 Nov criterion change. These are ar
 - Wohlin, C. (2014). Guidelines for snowballing in systematic literature studies and a replication in software engineering. *EASE '14*.
 
 Citation details above are from memory; check them before use (listed in `TODO.md`).
+
+## 9. Voice-games side review: database search (drafted 4 Dec 2026; formant terms added 7 Dec)
+
+For `games.html`. Two blocks (voice input AND game); the DHH block is run as a second step to count the subset, not as a filter. Exports go in `search-exports/` named `<database>_<YYYY-MM-DD>.<ext>`; log date, string, filters and hits in `data/games-search.csv`.
+
+**Scopus** (Advanced document search; paste as is)
+
+```
+TITLE-ABS-KEY ( ( "voice-controlled" OR "voice control*" OR "voice input" OR "vocal input" OR "voice-based" OR "voice-driven" OR "voice interaction" OR "non-speech" OR nonspeech OR "non-verbal vocal*" OR "nonverbal vocal*" OR vocaliz* OR vocalis* OR humming OR "sustained vowel*" OR ( ( voice OR vocal ) W/3 ( pitch OR loudness OR intensity OR quality OR roughness OR feedback ) ) OR formant* ) AND ( game* OR gamif* OR "serious game*" OR videogame* ) )
+```
+
+DHH subset: add `AND TITLE-ABS-KEY ( deaf* OR "hard of hearing" OR "hearing impair*" OR "hearing loss" OR "cochlear implant*" )`.
+
+**PubMed**
+
+```
+("voice-controlled"[tiab] OR "voice control"[tiab] OR "voice input"[tiab] OR "vocal input"[tiab] OR "voice-based"[tiab] OR "non-speech"[tiab] OR "nonverbal vocal*"[tiab] OR "non-verbal vocal*"[tiab] OR vocaliz*[tiab] OR vocalis*[tiab] OR humming[tiab] OR "sustained vowel*"[tiab] OR formant*[tiab] OR "voice therapy"[tiab] OR "voice training"[tiab] OR "speech therapy"[tiab] OR "speech training"[tiab] OR "Speech Therapy"[Mesh]) AND (game*[tiab] OR gamif*[tiab] OR "serious game*"[tiab] OR "video game*"[tiab] OR videogame*[tiab] OR "Video Games"[Mesh])
+```
+
+**ACM Digital Library** (Advanced search, field: Abstract; wildcards avoided, word forms written out)
+
+```
+("voice-controlled" OR "voice control" OR "voice input" OR "vocal input" OR "voice-based" OR "voice interaction" OR "non-speech" OR nonspeech OR "non-verbal vocal" OR "nonverbal vocal" OR vocalization OR vocalisation OR vocalizations OR humming OR "sustained vowel" OR formant OR formants) AND (game OR games OR gaming OR gamification OR gamified OR "serious game")
+```
+
+Test: each search should retrieve the known items where the database indexes them (e.g. Sporka et al. 2006, Lan et al. 2014, Hailpern et al. 2009 in ACM; Pratt et al. 1993 is a known miss risk, as its abstract may not mention games).

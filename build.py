@@ -21,7 +21,7 @@ DATA = os.path.join(ROOT, "data")
 # Allowed values for the coded columns. Add a value here before using it in the CSV.
 VOCAB = {
     "include": {"yes", "pending", "background", "no"},
-    "criteria": {"1", "2", "3"},
+    "criteria": {"1", "2"},
     "whose_sound": {"own", "other", "both", "unknown"},
     "task": {"identify", "match", "detect", "produce", "rate", "unknown"},
     "timing": {"static", "real-time", "after-attempt", "unknown"},

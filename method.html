@@ -18,6 +18,7 @@
   <nav class="nav" aria-label="Pages">
     <a href="index.html">Overview</a>
     <a href="studies.html">Studies</a>
+    <a href="games.html">Voice games</a>
     <a href="method.html">Method</a>
     <a href="verify.html">Checks</a>
   </nav>
@@ -41,14 +42,15 @@
     <h2 id="crit-h">Inclusion criteria</h2>
     <p>A study is included if it meets all four criteria:</p>
     <ol>
-      <li><b>Display.</b> A visual display <b>computed from the acoustic signal</b>, static or real-time. The sound <b>drives</b> the display: the picture is produced from the sound by a fixed process, not by a person's interpretation of that particular sound (human involvement level 1–3 <a href="#human">below</a>). <b>Exception:</b> displays driven by symbolic music data such as MIDI are included when they were designed for DHH users; the <code>displays</code> column records the source, so these studies stay distinguishable from signal-based ones. Excluded: music notation and lyrics, which are writing systems rather than displays of the sound; physiological biofeedback (<a href="#physio">below</a>).</li>
-      <li><b>Sound.</b> Human voice (speech, singing, nonverbal vocalizations) is included for all users. Environmental sound and music are included only when the display was designed for or tested with DHH users.</li>
+      <li><b>Display.</b> A visual display <b>computed from the acoustic signal</b>, static or real-time. The sound <b>drives</b> the display: the picture is produced from the sound by a fixed process, not by a person's interpretation of that particular sound (human involvement level 1–3 <a href="#human">below</a>). Excluded: music notation and lyrics, which are writing systems rather than displays of the sound; physiological biofeedback (<a href="#physio">below</a>).</li>
+      <li><b>Sound.</b> Human voice: speech, singing and nonverbal vocalizations, whether the display shows the viewer's own voice (visual feedback) or other people's (observation). When a display shows several kinds of sound, the study is included if voice is one of its target sounds and results are reported for it. Excluded: environmental sound, music and animal sounds. Studies of these are kept as adjacent designs (<code>include = background</code>, reason <code>not-voice</code>): they can inform design and are discussed, but are not counted in the map.</li>
       <li><b>Users.</b> The display is meant to be used <b>without specialist knowledge of sound analysis</b>. Users can be hearing or DHH, any age, clinical or non-clinical. Training with the display within the study is allowed at any level and coded (<a href="#training">below</a>). Excluded: studies whose only participants are specialists trained to analyse sound through visual representations (acousticians, phoneticians, audio engineers, bioacousticians); such groups appear only as comparisons.</li>
       <li><b>Display evaluated in a user study.</b> Participants used the display and the study measured an outcome of it: whether it can be read, whether it is useful, its effect on learning or experience, or how it compares with other displays. Excluded: a system description, a demo or a design rationale alone; studies where the display is only a tool and is not itself evaluated; music visualizations made as artistic or creative work without a user study.</li>
     </ol>
-    <p><b>Strands.</b> Included studies are grouped into three strands by setting: (1) reading speech from displays of others' voices; (2) displays as feedback on one's own voice in speech or singing training, including speech therapy and singing pedagogy; (3) sound visualization designed for or tested with DHH users. The strands organize the map and are recorded in the <code>criteria</code> column; they are not inclusion criteria, and a study can sit in more than one.</p>
+    <p><b>Strands.</b> Included studies are grouped by whose voice the display shows: (1) <b>observing others' voices</b>, such as spectrogram reading, captions that show prosody or emotion, and voice displays for DHH users; (2) <b>visual feedback on one's own voice</b> in speech or singing training, including speech therapy, singing pedagogy and speech training for DHH learners. Deaf and hard-of-hearing users are not a strand of their own; they are coded per study (<code>dhh</code>, <code>access</code>). The strands are recorded in the <code>criteria</code> column; they are not inclusion criteria, and a study can sit in both.</p>
     <p class="muted" style="font-size:13.5px">Revised 1 Nov 2026: the rule “computed from the acoustic signal” previously excluded all MIDI-driven displays, including Nanayakkara et al. (2013). The user-study requirement now does the work of keeping out artistic music visualizers.</p>
     <p class="muted" style="font-size:13.5px">Added 9 Nov 2026: the “sound drives the display” rule and the human involvement levels, following discussion with David. Wizard-of-Oz studies are included and coded by the intended system.</p>
+    <p class="muted" style="font-size:13.5px">Revised 4 Dec 2026 (criterion 2), on the supervisor's advice: scope narrowed to the human voice. Environmental sound and music, previously included for DHH users, and the MIDI exception were dropped; their studies became adjacent designs. The DHH strand was dissolved into the two remaining strands.</p>
     <p class="muted" style="font-size:13.5px">Revised 9 Nov 2026 (criterion 3): the line is drawn by the knowledge a display requires, not by who the users are. “Experts” was defined by spectrogram reading and no longer fits displays that are not spectrograms; training is now a property of how the system is learned, not an exclusion rule.</p>
     <p class="muted" style="font-size:13.5px">Restructured 9 Nov 2026: the three criteria (reading spectrograms, spectral feedback, DHH) became criteria that every study must meet (five, then four after merging “display is the object of study” with “user study”), and the three settings became strands. Under the new form, criteria 1–2 are no longer limited to spectral displays, and training given within a study no longer excludes it.</p>
     <p id="physio"><b>Physiological biofeedback is excluded</b>: displays of the articulators or muscles rather than of the sound, such as ultrasound tongue imaging, electropalatography, electromagnetic articulography, surface EMG, electroglottography and laryngeal endoscopy. Reasons: (1) they show how a sound is made, not what it sounds like, while this review is about visual representations of the acoustic signal; (2) they need sensors on or in the speaker, so they cannot show other people's voices or everyday sounds and do not apply to reading others' sound or to DHH sound access. They appear only where a study compares them with an acoustic display (e.g. McAllister et al., 2025).</p>
@@ -233,8 +235,8 @@
         <p class="muted" id="dec-pitch"></p>
       </div>
       <div class="decision panel">
-        <b>Environmental sound and music? <span class="muted">Settled 9 Nov: DHH only</span></b>
-        <p>Most DHH sound-awareness displays target environmental sounds (doorbells, alarms, speech nearby), not voice. Criterion 2 includes environmental sound and music only when the display was designed for or tested with DHH users, because those studies test the same question for the same users: what a computed picture of sound conveys without hearing.</p>
+        <b>Environmental sound and music? <span class="muted">Settled 4 Dec: excluded</span></b>
+        <p>Most DHH sound-awareness displays target environmental sounds (doorbells, alarms, speech nearby), not voice. They were included for DHH users until 4 Dec, then moved to adjacent designs when the review was narrowed to the human voice. Displays that show voice among other sounds stay in when voice is a target sound and results are reported for it.</p>
       </div>
     </div>
   </section>
@@ -311,9 +313,9 @@
     return xs.length ? `<b>${xs.length}</b> <span class="muted" style="font-size:12.5px">${xs.map(s => esc(window.SVR.shortAuthors(s.authors)) + " " + s.year).join(", ")}</span>` : '<span class="muted">–</span>';
   };
   document.getElementById("design-matrix").innerHTML =
-    `<thead><tr><th>Design</th><th>1 · Reading</th><th>2 · Voice training</th><th>3 · DHH</th></tr></thead><tbody>` +
+    `<thead><tr><th>Design</th><th>1 · Others' voices</th><th>2 · Own voice</th></tr></thead><tbody>` +
     DES.filter(d => IN.some(s => s.design === d)).map(d =>
-      `<tr><td><a href="studies.html?view=table&design=${d}">${esc(window.SVR.VALUE.design[d])}</a></td><td>${cell(d, "1")}</td><td>${cell(d, "2")}</td><td>${cell(d, "3")}</td></tr>`).join("") + "</tbody>";
+      `<tr><td><a href="studies.html?view=table&design=${d}">${esc(window.SVR.VALUE.design[d])}</a></td><td>${cell(d, "1")}</td><td>${cell(d, "2")}</td></tr>`).join("") + "</tbody>";
   // ---------- references ----------
   const REFS = (window.REFERENCES || []).slice().sort((a, b) => a.authors.localeCompare(b.authors) || a.year - b.year);
   const CL = window.CLAIMS || [];

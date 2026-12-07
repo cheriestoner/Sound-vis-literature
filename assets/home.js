@@ -130,7 +130,7 @@
     ["feature", "Acoustic features", "selected measurable quantities: F0, loudness, location"],
     ["inferred", "Inferred categories", "output of a recognizer: sound class, emotion"],
     ["learned", "Learned representation", "a neural network's latent space"],
-    ["symbolic", "Symbolic data", "note data (MIDI), not audio; DHH music only"],
+    ["symbolic", "Symbolic data", "note data (MIDI), not audio; outside scope since 4 Dec"],
   ];
   const COLS = [["plot", "Plot"], ["abstract", "Abstract mapping"], ["symbol", "Symbol"]];
   function card(d) {

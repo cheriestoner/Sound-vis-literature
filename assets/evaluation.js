@@ -3,7 +3,7 @@
   "use strict";
   const { CRIT, VALUE, esc, shortAuthors } = window.SVR;
   const IN = (window.STUDIES || []).filter(s => s.include === "yes" || s.include === "pending");
-  const CRITS = ["1", "2", "3"];
+  const CRITS = ["1", "2"];
   const nNum = s => { const m = String(s.n || "").match(/^\d+/); return m ? +m[0] : null; };
   const href = s => `studies.html?view=table&q=${encodeURIComponent(s.id)}`;
   const dot = (s, c) => `<a class="dot k${c}${s.include === "pending" ? " pend" : ""}" href="${href(s)}" data-id="${esc(s.id)}" aria-label="${esc(shortAuthors(s.authors))} ${s.year}"></a>`;

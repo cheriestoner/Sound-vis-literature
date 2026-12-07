@@ -55,9 +55,8 @@
     { label: "2010s", lo: 2010, hi: 2019 }, { label: "2020s", lo: 2020, hi: 9999 },
   ];
   const LANE_TEXT = {
-    "1": "Others' speech, mostly static pictures",
-    "2": "Own voice, real-time feedback",
-    "3": "Others' sound, often peripheral",
+    "1": "Others' voices: reading, captions, awareness",
+    "2": "Own voice, mostly real-time feedback",
   };
   function tile(s, c) {
     const cls = ["tile", s.include === "pending" ? "pending" : "", s.include === "no" ? "excl" : ""].join(" ");
@@ -66,7 +65,7 @@
       <div class="cap"><b>${esc(shortAuthors(s.authors))}</b><span>${s.year}${s.include === "no" ? " · excl." : ""}</span><span class="ev-line">${esc(evalShort(s))}</span></div></button>`;
   }
   function renderWall(rows) {
-    const lanes = state.criterion ? [state.criterion] : ["1", "2", "3"];
+    const lanes = state.criterion ? [state.criterion] : ["1", "2"];
     const grid = lanes.map(c => BINS.map(b => rows.filter(s => s.criteria.includes(c) && s.year >= b.lo && s.year <= b.hi)));
     const widths = BINS.map((b, j) => Math.max(1, ...grid.map(l => l[j].length)));
     const cols = widths.map(w => `minmax(126px, ${Math.min(w, 6)}fr)`).join(" ");
